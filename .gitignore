@@ -1,0 +1,32 @@
+############################
+# Node / SvelteKit
+############################
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+frontend/.env
+frontend/.env.*
+frontend/.vite
+
+############################
+# Java / Spring Boot
+############################
+backend/target/
+backend/*.log
+
+# Ignore env-based properties
+backend/src/main/resources/application.properties
+backend/src/main/resources/application-*.properties
+
+############################
+# IDE Files
+############################
+.idea/
+.vscode/
+*.iml
+
+############################
+# OS Files
+############################
+.DS_Store
+Thumbs.db
