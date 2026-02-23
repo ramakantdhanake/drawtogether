@@ -1,4 +1,4 @@
-package com.drawtogether.security;
+package com.example.backend.service.security;
 
 import io.jsonwebtoken.*;
 import io.jsonwebtoken.security.Keys;

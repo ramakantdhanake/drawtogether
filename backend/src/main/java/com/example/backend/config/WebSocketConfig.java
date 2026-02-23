@@ -1,6 +1,6 @@
-package com.drawtogether.config;
+package com.example.backend.config;
 
-import com.drawtogether.security.JwtUtil;
+import com.example.backend.service.security.JwtUtil;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.messaging.Message;
 import org.springframework.messaging.MessageChannel;

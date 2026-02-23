@@ -1,10 +1,9 @@
-package com.drawtogether.service;
+package com.example.backend.service;
 
-import com.drawtogether.dto.Dto;
-import com.drawtogether.entity.Room;
-import com.drawtogether.entity.User;
-import com.drawtogether.repository.RoomRepository;
-import com.drawtogether.repository.UserRepository;
+import com.example.backend.dto.Dto;
+import com.example.backend.entity.Room;
+import com.example.backend.repository.RoomRepository;
+import com.example.backend.repository.UserRepository;
 import org.springframework.stereotype.Service;
 
 @Service

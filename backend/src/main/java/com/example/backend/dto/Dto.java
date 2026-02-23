@@ -1,4 +1,4 @@
-package com.drawtogether.dto;
+package com.example.backend.dto;
 
 import jakarta.validation.constraints.*;
 import lombok.Data;
@@ -39,6 +39,7 @@ public class Dto {
     // ── WebSocket ─────────────────────────────────────────────
 
     @Data
+    @AllArgsConstructor
     public static class ShapeMessage {
         private String type;     // "chat"
         private String message;  // JSON: {"shape":{...}}

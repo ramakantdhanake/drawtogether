@@ -1,6 +1,6 @@
-package com.drawtogether.repository;
+package com.example.backend.repository;
 
-import com.drawtogether.entity.Room;
+import com.example.backend.entity.Room;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 

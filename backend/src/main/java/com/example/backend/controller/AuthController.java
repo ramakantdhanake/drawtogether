@@ -1,7 +1,7 @@
-package com.drawtogether.controller;
+package com.example.backend.controller;
 
-import com.drawtogether.dto.Dto;
-import com.drawtogether.service.AuthService;
+import com.example.backend.dto.Dto;
+import com.example.backend.service.AuthService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

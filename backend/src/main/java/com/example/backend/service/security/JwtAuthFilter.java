@@ -1,4 +1,4 @@
-package com.drawtogether.security;
+package com.example.backend.service.security;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

@@ -1,9 +1,9 @@
-package com.drawtogether.service;
+package com.example.backend.service;
 
-import com.drawtogether.dto.Dto;
-import com.drawtogether.entity.User;
-import com.drawtogether.repository.UserRepository;
-import com.drawtogether.security.JwtUtil;
+import com.example.backend.dto.Dto;
+import com.example.backend.entity.User;
+import com.example.backend.repository.UserRepository;
+import com.example.backend.service.security.JwtUtil;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 

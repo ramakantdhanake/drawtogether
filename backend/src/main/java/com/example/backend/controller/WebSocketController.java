@@ -1,8 +1,8 @@
-package com.drawtogether.controller;
+package com.example.backend.controller;
 
-import com.drawtogether.dto.Dto;
-import com.drawtogether.service.ChatService;
-import com.drawtogether.service.RoomService;
+import com.example.backend.dto.Dto;
+import com.example.backend.service.ChatService;
+import com.example.backend.service.RoomService;
 import org.springframework.messaging.handler.annotation.MessageMapping;
 import org.springframework.messaging.handler.annotation.Payload;
 import org.springframework.messaging.simp.SimpMessagingTemplate;
